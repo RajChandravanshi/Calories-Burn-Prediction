@@ -101,13 +101,13 @@ Key findings from the EDA:
 
 ---
 
-## 📜 Results & Insights
+## Results & Insights
 - **Strong Multicollinearity**: Strong multicollinearity between the features of the dataset.
 - **Best model**:  XGB Regressor achieved the highest R² score with the lowest errors.
 
 ---
 
-## 💡 Future Improvements
+## Future Improvements
 - Incorporate more activity-specific features (e.g., activity type, intensity level).
 - Use deep learning for improved predictions on larger datasets.
 - Deploy as an API for integration with fitness applications.
